@@ -1,1 +1,5 @@
 data/designplot.sqlite
+# WAL 模式伴随文件：漏掉会让 -wal（可能是库数据）被提交
+data/designplot.sqlite-wal
+data/designplot.sqlite-shm
+data/designplot.sqlite-journal
